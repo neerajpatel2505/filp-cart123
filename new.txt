@@ -1,0 +1,9 @@
+This is demo file
+hii.........
+welcome..........
+
+CRUD :
+C - create
+R - read
+U - Update/modify----
+D - delete
